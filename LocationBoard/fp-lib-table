@@ -1,4 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "CustomFootprints") (type "KiCad") (uri "C:/Users/user/Proton Drive/benedict.conn/My files/Nebula/CustomFootprints") (options "") (descr ""))
+	(lib (name "CustomFootprints") (type "KiCad") (uri "C:/Users/user/Proton Drive/benedict.conn/My files/Nebula/CustomFootprints.pretty") (options "") (descr ""))
 )
