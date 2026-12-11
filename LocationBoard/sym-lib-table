@@ -5,4 +5,5 @@
 	(lib (name "ADXL375BCCZ") (type "KiCad") (uri "C:/Users/user/Proton Drive/benedict.conn/My files/Nebula/CustomSymbols/ADXL375BCCZ.kicad_sym") (options "") (descr ""))
 	(lib (name "MMC5983MA") (type "KiCad") (uri "C:/Users/user/Proton Drive/benedict.conn/My files/Nebula/CustomSymbols/MMC5983MA.kicad_sym") (options "") (descr ""))
 	(lib (name "ABMM-16.000MHZ-B2-T") (type "KiCad") (uri "C:/Users/user/Proton Drive/benedict.conn/My files/Nebula/CustomSymbols/ABMM-16.000MHZ-B2-T.kicad_sym") (options "") (descr ""))
+	(lib (name "FTSH-107-01-L-DH") (type "KiCad") (uri "C:/Users/user/Proton Drive/benedict.conn/My files/Nebula/CustomSymbols/FTSH-107-01-L-DH.kicad_sym") (options "") (descr ""))
 )
