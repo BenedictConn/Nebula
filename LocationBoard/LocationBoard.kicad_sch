@@ -4949,6 +4949,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 72.39) (xy 173.99 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b632b2e-aea9-4a50-a22e-9392e0bdd0e6")
+	)
+	(wire
+		(pts
 			(xy 40.64 26.67) (xy 39.37 26.67)
 		)
 		(stroke
@@ -5149,6 +5159,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 74.93) (xy 173.99 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a547a306-42d9-451f-bde3-90519e68a692")
+	)
+	(wire
+		(pts
 			(xy 116.84 52.07) (xy 121.92 52.07)
 		)
 		(stroke
@@ -5186,6 +5206,16 @@
 			(type default)
 		)
 		(uuid "bcafac5d-3dde-4231-b163-ee2600c75eb9")
+	)
+	(wire
+		(pts
+			(xy 120.65 74.93) (xy 121.92 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf1c1c17-ed91-4dbb-b687-405dc0d756d1")
 	)
 	(wire
 		(pts
@@ -5337,6 +5367,16 @@
 		)
 		(uuid "342595b6-8252-4980-a283-936a725a8d11")
 	)
+	(label "UART2_MCU_TX"
+		(at 120.65 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4063cfdd-fa81-4939-b348-c3aa0edbb9e0")
+	)
 	(label "UART1_MCU_RX"
 		(at 173.99 72.39 0)
 		(effects
@@ -5356,6 +5396,16 @@
 			(justify left bottom)
 		)
 		(uuid "5e8b5646-edff-4705-930e-fa89d680b87c")
+	)
+	(label "UART2_MCU_RX"
+		(at 173.99 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "65d3ce58-1f94-467a-8445-6c5c44339afe")
 	)
 	(label "SPI2_MISO"
 		(at 173.99 64.77 0)
